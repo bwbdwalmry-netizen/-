@@ -1,0 +1,344 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>توكلنا حضرموت — تطبيق العامل</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e979c76e4e7cb6ea===../../design-systems/tawakkalna/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCBE',
+        'light-on-tertiary-container': '#2C1600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#F9F9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#B6EBFE',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#FFDCBE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#306576',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen">
+  <div class="mx-auto w-full min-h-screen max-w-[390px] overflow-x-hidden bg-light-surface flex flex-col pb-20">
+
+    <!-- Worker Mobile Header -->
+    <header class="sticky top-0 z-20 border-b border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary">
+            <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">ع ش</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">عوض بن شملان</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">فني سباكة معتمد • المكلا</span>
+          </div>
+        </div>
+
+        <button id="availability-toggle" type="button" aria-pressed="true" class="inline-flex items-center gap-1.5 rounded-full bg-success px-3 py-1.5 text-on-success transition-colors duration-state-change">
+          <span class="h-2 w-2 rounded-full bg-light-surface-container-lowest"></span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">متاح للطلبات</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Deep Teal Wallet & Commission Summary -->
+      <section aria-label="ملخص الأرباح والعمولة" class="rounded-lg bg-light-primary-container p-gutter-md text-light-on-primary-container shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <span class="font-label text-label-sm opacity-90" data-design-text-token="label-sm">محفظة العامل • الريال اليمني</span>
+          <span class="rounded-full bg-light-surface-container-lowest px-2.5 py-0.5 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">حساب مفعّل</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded-DEFAULT bg-light-primary p-3">
+            <span class="font-label text-label-sm opacity-85" data-design-text-token="label-sm">أرباح الأسبوع</span>
+            <p class="font-headline text-headline-md tabular-nums mt-0.5" data-design-text-token="headline-md">68,500 ر.ي</p>
+          </div>
+          <div class="rounded-DEFAULT bg-light-primary p-3">
+            <span class="font-label text-label-sm opacity-85" data-design-text-token="label-sm">عمولة المنصة (10%)</span>
+            <p class="font-headline text-headline-md tabular-nums mt-0.5" data-design-text-token="headline-md">6,850 ر.ي</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Task Card -->
+      <section aria-label="المهمة النشطة الآن">
+        <h2 class="font-headline text-headline-sm text-light-on-surface mb-2" data-design-text-token="headline-sm">المهمة النشطة الآن</h2>
+        <article class="rounded-md border border-light-primary bg-light-surface-container-lowest p-gutter-md shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">#TWK-904</span>
+            <span id="task-status-badge" class="rounded-full bg-warning px-3 py-0.5 font-label text-label-sm text-on-warning" data-design-text-token="label-sm">في الطريق</span>
+          </div>
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">إصلاح تسرب مياه وتبديل محبس رئيسي</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">الزبون: سعيد باحاج • حي الديس، المكلا</p>
+          <p class="font-mono text-mono-sm text-light-primary tabular-nums mt-1" data-design-text-token="mono-sm">التسعير التقديري: 12,000 ر.ي (نقداً)</p>
+
+          <div class="mt-3 grid grid-cols-3 gap-1.5">
+            <button type="button" data-status="في الطريق" class="task-step-btn rounded-full bg-light-primary py-1.5 text-light-on-primary">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">في الطريق</span>
+            </button>
+            <button type="button" data-status="قيد التنفيذ" class="task-step-btn rounded-full border border-light-outline-variant py-1.5 text-light-on-surface">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">بدأت العمل</span>
+            </button>
+            <button type="button" data-status="مكتمل" class="task-step-btn rounded-full border border-light-outline-variant py-1.5 text-light-on-surface">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">تم الإنجاز</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Incoming Direct Requests -->
+      <section aria-label="طلبات جديدة موجهة لك">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">طلبات جديدة اختارتك (2)</h2>
+          <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">تحديث مباشر</span>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md shadow-sm">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">تأسيس سباكة مغسلة + فحص ضغط</span>
+              <span class="rounded-full bg-light-secondary-container px-2.5 py-0.5 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">فوري</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">فوه (المساكن) • يبعد 2.4 كم • 15,000 ر.ي تقديري</p>
+            <div class="mt-3 flex items-center gap-2">
+              <button type="button" class="flex-1 rounded-full bg-light-primary py-2 text-light-on-primary">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">قبول الطلب</span>
+              </button>
+              <button type="button" class="rounded-full border border-light-outline-variant px-4 py-2 text-light-on-surface-variant">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">تجاهل</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md shadow-sm">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">صيانة خزان أرضي وعوامة</span>
+              <span class="rounded-full bg-light-surface-container-low px-2.5 py-0.5 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">اليوم</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">حي السلام • يبعد 4.1 كم • 9,500 ر.ي تقديري</p>
+            <div class="mt-3 flex items-center gap-2">
+              <button type="button" class="flex-1 rounded-full bg-light-primary py-2 text-light-on-primary">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">قبول الطلب</span>
+              </button>
+              <button type="button" class="rounded-full border border-light-outline-variant px-4 py-2 text-light-on-surface-variant">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">تجاهل</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Published Portfolio Quick Action with Real Thumbnail -->
+      <section class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDD4NmAS8FEByO6iNJfPHWCxK2-ybW0U7JrOrYMfKUSk40vgabRvyzrw_Haxpn6zl4mPendK7zy1qxa9sk9Oxg1NFurPk3x8tzr1rtB4vAep8_5BRlbsPoKSLPiNdlt_qJ-oWqt3Y9OzHhN1-0HZXogHWzLv-AxfhYi3TMZ6UgXOkRd59HEyo18kS9QO8BLLdITaeaVqEQtRNNclWVxasebZfjYjgmmjfHfg6D3_xb_D64TRMf3cQ" alt="صورة من معرض أعمالي" class="h-14 w-14 shrink-0 rounded-DEFAULT object-cover" data-stitch-original-src="0a1f63e374b13f97===../../images/work_plumbing.jpg">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">معرض أعمالي (12 صورة)</span>
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">يظهر للزبائن عند اختيارك</span>
+          </div>
+        </div>
+        <button type="button" class="shrink-0 rounded-full border border-light-primary bg-light-surface-container-lowest px-3 py-1.5 text-light-primary">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">+ نشر عمل</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar -->
+    <nav aria-label="التنقل السفلي" class="fixed bottom-0 right-0 left-0 mx-auto max-w-[390px] border-t border-light-outline-variant bg-light-surface-container-lowest px-4 py-2">
+      <div class="grid grid-cols-4 gap-1 text-center">
+        <a href="#home" aria-current="page" class="flex flex-col items-center gap-0.5 text-light-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">الرئيسية</span>
+        </a>
+        <a href="#requests" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+          <span class="material-symbols-outlined" aria-hidden="true">work</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">الطلبات</span>
+        </a>
+        <a href="#wallet" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+          <span class="material-symbols-outlined" aria-hidden="true">account_balance_wallet</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">المحفظة</span>
+        </a>
+        <a href="#profile" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+          <span class="material-symbols-outlined" aria-hidden="true">person</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">ملفي</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('availability-toggle');
+      let available = true;
+      toggle.addEventListener('click', () => {
+        available = !available;
+        toggle.setAttribute('aria-pressed', String(available));
+        if (available) {
+          toggle.className = 'inline-flex items-center gap-1.5 rounded-full bg-success px-3 py-1.5 text-on-success transition-colors duration-state-change';
+          toggle.querySelector('span[data-design-text-token]').textContent = 'متاح للطلبات';
+        } else {
+          toggle.className = 'inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-highest px-3 py-1.5 text-light-on-surface-variant transition-colors duration-state-change';
+          toggle.querySelector('span[data-design-text-token]').textContent = 'غير متاح';
+        }
+      });
+
+      const badge = document.getElementById('task-status-badge');
+      const stepBtns = document.querySelectorAll('.task-step-btn');
+      stepBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const s = btn.dataset.status;
+          badge.textContent = s;
+          badge.className = s === 'مكتمل'
+            ? 'rounded-full bg-success px-3 py-0.5 font-label text-label-sm text-on-success'
+            : 'rounded-full bg-warning px-3 py-0.5 font-label text-label-sm text-on-warning';
+
+          stepBtns.forEach((b) => {
+            b.className = 'task-step-btn rounded-full border border-light-outline-variant py-1.5 text-light-on-surface';
+          });
+          btn.className = 'task-step-btn rounded-full bg-light-primary py-1.5 text-light-on-primary';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

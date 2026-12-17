@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>توكلنا حضرموت — تتبع الطلب والمحادثة المباشرة</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e979c76e4e7cb6ea===../../design-systems/tawakkalna/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#003441',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F4C5C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#482700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDCBE',
+        'light-on-tertiary-container': '#2C1600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#F9F9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E2E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DCE4E7',
+        'light-on-surface-variant': '#40484B',
+        'light-outline': '#70787C',
+        'light-outline-variant': '#C0C8CB',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#9ACEE1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#9ACEE1',
+        'dark-on-primary': '#003542',
+        'dark-primary-container': '#0F4C5C',
+        'dark-on-primary-container': '#B6EBFE',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#F3BC87',
+        'dark-on-tertiary': '#492901',
+        'dark-tertiary-container': '#623D13',
+        'dark-on-tertiary-container': '#FFDCBE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E2E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#37393B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E1E2E4',
+        'dark-surface-variant': '#40484B',
+        'dark-on-surface-variant': '#C0C8CB',
+        'dark-outline': '#8A9295',
+        'dark-outline-variant': '#40484B',
+        'dark-inverse-surface': '#E1E2E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#306576',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Tajawal"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Tajawal"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen">
+  <div class="mx-auto w-full min-h-screen max-w-[390px] overflow-x-hidden bg-light-surface flex flex-col pb-24">
+
+    <!-- Contextual Detail Header -->
+    <header class="sticky top-0 z-20 border-b border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-3">
+      <div class="flex items-center justify-between gap-2">
+        <a href="../tawakkalna-customer/CustomerHome.html" aria-label="العودة للرئيسية" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">arrow_forward</span>
+        </a>
+        <div class="flex flex-col items-center">
+          <h1 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">تتبع الطلب والمحادثة</h1>
+          <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">#TWK-905</span>
+        </div>
+        <button type="button" aria-label="إبلاغ الإدارة" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-error">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">support_agent</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Live Status Stepper Card -->
+      <section aria-label="حالة الطلب الحالية" class="rounded-lg bg-light-primary-container p-gutter-md text-light-on-primary-container shadow-sm">
+        <div class="flex items-center justify-between mb-3">
+          <span class="rounded-full bg-warning px-3 py-0.5 font-label text-label-sm text-on-warning" data-design-text-token="label-sm">في الطريق إليك</span>
+          <span class="font-label text-label-sm opacity-90 tabular-nums" data-design-text-token="label-sm">يصل خلال 15 دقيقة</span>
+        </div>
+
+        <div class="grid grid-cols-4 gap-1.5 text-center">
+          <div class="flex flex-col items-center gap-1">
+            <span class="flex h-7 w-7 items-center justify-center rounded-full bg-success text-on-success">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">check</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">تم القبول</span>
+          </div>
+          <div class="flex flex-col items-center gap-1">
+            <span class="flex h-7 w-7 items-center justify-center rounded-full bg-warning text-on-warning">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">directions_car</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">في الطريق</span>
+          </div>
+          <div class="flex flex-col items-center gap-1 opacity-60">
+            <span class="flex h-7 w-7 items-center justify-center rounded-full bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">build</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">بدأ العمل</span>
+          </div>
+          <div class="flex flex-col items-center gap-1 opacity-60">
+            <span class="flex h-7 w-7 items-center justify-center rounded-full bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">task_alt</span>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">تم الإنجاز</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Assigned Craftsman & Order Info -->
+      <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md shadow-sm flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary">
+              <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">ع ش</span>
+            </div>
+            <div class="flex flex-col">
+              <div class="flex items-center gap-1">
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">عوض بن شملان</h2>
+                <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">verified</span>
+              </div>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">فني سباكة • المكلا (فوه)</span>
+            </div>
+          </div>
+          <button type="button" aria-label="اتصال بالحرفي" class="inline-flex items-center gap-1 rounded-full bg-light-surface-container-low px-3 py-1.5 text-light-primary border border-light-outline-variant">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">call</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">اتصال</span>
+          </button>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-2.5 flex items-center justify-between">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">الخدمة المطلوبة</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">كشف تسربات وإصلاح عطل</span>
+          </div>
+          <div class="flex flex-col text-left">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">التكلفة (نقداً)</span>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">3,500 ر.ي</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Direct Chat Section -->
+      <section aria-label="المحادثة المباشرة" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md shadow-sm flex flex-col gap-3">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">المحادثة المباشرة</h2>
+          <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">متصل الآن</span>
+        </div>
+
+        <div id="chat-messages" class="flex flex-col gap-2.5">
+          <!-- Craftsman Message -->
+          <div class="self-start max-w-[85%] rounded-md bg-light-surface-container-low px-3 py-2 text-light-on-surface">
+            <p class="font-body text-body-md" data-design-text-token="body-md">السلام عليكم أخي سعيد، أنا في طريقي إليك إلى حي فوه المساكن.</p>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums block mt-1" data-design-text-token="mono-sm">12:25 م</span>
+          </div>
+
+          <!-- Customer Message -->
+          <div class="self-end max-w-[85%] rounded-md bg-light-primary px-3 py-2 text-light-on-primary">
+            <p class="font-body text-body-md" data-design-text-token="body-md">وعليكم السلام، حياك الله، البيت بجانب مسجد النور.</p>
+            <span class="font-mono text-mono-sm opacity-80 tabular-nums block mt-1" data-design-text-token="mono-sm">12:27 م</span>
+          </div>
+        </div>
+
+        <!-- Chat Input -->
+        <form id="chat-form" class="flex items-center gap-2 pt-1">
+          <input id="chat-input" type="text" placeholder="اكتب رسالتك لعوض بن شملان..." aria-label="اكتب رسالة" class="flex-1 rounded-full border border-light-outline-variant bg-light-surface-container-low px-4 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+          <button type="submit" aria-label="إرسال" class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">send</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Rating & Completion Card -->
+      <section aria-label="تأكيد الإنجاز والتقييم" class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-2.5">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">تقييم الحرفي بعد الإتمام</h2>
+          <div id="star-rating" class="flex items-center gap-0.5 text-light-secondary">
+            <button type="button" data-star="1" aria-label="نجمة 1" class="star-btn"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            <button type="button" data-star="2" aria-label="نجمة 2" class="star-btn"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            <button type="button" data-star="3" aria-label="نجمة 3" class="star-btn"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            <button type="button" data-star="4" aria-label="نجمة 4" class="star-btn"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            <button type="button" data-star="5" aria-label="نجمة 5" class="star-btn"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          </div>
+        </div>
+        <button id="confirm-complete-btn" type="button" class="w-full rounded-full bg-success py-2.5 text-on-success">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">تأكيد الدفع نقداً وإتمام الطلب</span>
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById('chat-form');
+      const input = document.getElementById('chat-input');
+      const list = document.getElementById('chat-messages');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = input.value.trim();
+        if (!text) return;
+        const bubble = document.createElement('div');
+        bubble.className = 'self-end max-w-[85%] rounded-md bg-light-primary px-3 py-2 text-light-on-primary';
+        bubble.innerHTML = '<p class="font-body text-body-md" data-design-text-token="body-md"></p><span class="font-mono text-mono-sm opacity-80 tabular-nums block mt-1" data-design-text-token="mono-sm">الآن</span>';
+        bubble.querySelector('p').textContent = text;
+        list.appendChild(bubble);
+        input.value = '';
+      });
+
+      const confirmBtn = document.getElementById('confirm-complete-btn');
+      confirmBtn.addEventListener('click', () => {
+        confirmBtn.querySelector('span').textContent = 'تم تأكيد الإتمام وإرسال التقييم ✓';
+      });
+    })();
+  </script>
+
+
+</body></html>

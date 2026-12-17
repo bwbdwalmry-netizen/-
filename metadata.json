@@ -1,0 +1,6 @@
+{
+  "name": "توكلنا حضرموت — منصة الخدمات والحرفيين",
+  "description": "منصة توكلنا حضرموت للوساطة المباشرة بين الزبائن والحرفيين المعتمدين في المكلا وسيئون والشحر وتريم مع لوحة الإدارة ومحفظة العمولات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
